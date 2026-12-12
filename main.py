@@ -43,6 +43,10 @@ def validate(text: str) -> list[str]:
     return bad
 
 
+def report(text: str) -> None:
+    print(f"recipe ok: {len(text)}/{LIMIT} chars, {len(NOTES)} public notes covered")
+
+
 def main() -> int:
     text = load()
     problems = validate(text)
